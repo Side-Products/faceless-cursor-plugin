@@ -1,0 +1,31 @@
+{
+  "name": "faceless",
+  "displayName": "Faceless",
+  "version": "1.1.11",
+  "description": "Create, render and publish AI faceless videos with Faceless.so.",
+  "author": {
+    "name": "Faceless.so",
+    "email": "pushpit@faceless.so",
+    "url": "https://faceless.so"
+  },
+  "homepage": "https://faceless.so/developers",
+  "repository": "https://github.com/Side-Products/faceless-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "faceless",
+    "ai-video",
+    "youtube",
+    "tiktok",
+    "video-generation",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "faceless",
+    "video",
+    "youtube",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
